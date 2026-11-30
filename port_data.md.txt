@@ -1,0 +1,338 @@
+# PROJECT: RENE'S PERSONAL DEVELOPER PORTFOLIO
+
+## 1. Project Overview
+
+Create a modern, professional, visually attractive, and responsive personal portfolio website for **Iraguha Mpano Rene Prince**, a Software Developer.
+
+The website must be developed using:
+- HTML5
+- CSS3
+- Vanilla JavaScript
+
+**IMPORTANT:** Put the entire project in ONE single file called `rene.html`.
+
+Do not create separate CSS, JavaScript, or HTML files. All CSS must be inside a `<style>` tag, and all JavaScript must be inside a `<script>` tag in `rene.html`.
+
+The result should look like a professional portfolio that a software developer can use when applying for internships, apprenticeships, and software development opportunities.
+
+## 2. Design Direction
+
+Create a premium, minimalist developer portfolio inspired by modern software engineering portfolios.
+
+### Visual style
+- Clean and minimal layout.
+- White and very light grey backgrounds.
+- Deep navy or dark blue for important text.
+- Electric blue as the primary accent color.
+- Subtle gradients.
+- Rounded corners.
+- Soft shadows.
+- Smooth transitions and hover effects.
+- Professional typography.
+- Excellent spacing and alignment.
+- Avoid unnecessary decorations and excessive animations.
+
+Use a modern font such as Inter or Poppins from Google Fonts.
+
+The website should look elegant, not like a basic school assignment.
+
+## 3. Navigation Bar
+
+Create a fixed or sticky navigation bar containing:
+
+- RENE (personal logo/text).
+- Home
+- About
+- Skills
+- Projects
+- Experience
+- Contact
+
+Requirements:
+- Smooth scrolling when clicking navigation links.
+- Highlight the active section.
+- Responsive mobile navigation with a hamburger menu.
+- A visible "Let's Talk" button.
+
+## 4. Hero Section
+
+Create an impressive hero section.
+
+Main content:
+
+Small introduction:
+"HELLO, I'M"
+
+Name:
+"IRAGUHA MPANO RENE PRINCE"
+
+Professional title:
+"Software Developer | Web Developer"
+
+Description:
+
+"I build modern, responsive, and user-friendly web applications. I enjoy solving problems through technology and transforming ideas into practical digital solutions."
+
+Add two buttons:
+- View My Projects
+- Contact Me
+
+Include:
+- A professional profile image placeholder.
+- A small badge saying "Open to Opportunities".
+- A decorative developer-themed visual element.
+- Social media icons for GitHub and LinkedIn.
+
+Make this section visually impressive and balanced.
+
+## 5. About Me Section
+
+Title: "About Me"
+
+Write a professional introduction explaining that I am a software development enthusiast with practical experience building web applications and working with modern development technologies.
+
+Mention:
+- Software development background.
+- Interest in frontend and backend development.
+- Experience working with databases and APIs.
+- Passion for learning new technologies.
+- Interest in building useful real-world software solutions.
+
+Add three small information cards:
+- Software Development
+- Web Application Development
+- Continuous Learning
+
+Include a "Download CV" button with a clearly identifiable placeholder link.
+
+## 6. Technical Skills Section
+
+Title: "My Technical Skills"
+
+Organize the skills into attractive categories.
+
+### Frontend Development
+- HTML5
+- CSS3
+- JavaScript
+- React
+- TypeScript
+- Tailwind CSS
+
+### Backend Development
+- Python
+- Django
+- Django REST Framework
+- REST APIs
+
+### Database
+- MySQL
+- SQLite
+
+### Development Tools
+- Git
+- GitHub
+- Postman
+- Docker
+- VS Code
+
+Display these skills using modern cards, icons, and simple visual indicators.
+
+Do not invent skill proficiency percentages or claim expertise that has not been established.
+
+## 7. Projects Section
+
+Title: "Featured Projects"
+
+Display projects in a professional responsive card grid.
+
+Each project card must have:
+- Project image or visual placeholder.
+- Project name.
+- Short description.
+- Technologies used.
+- GitHub button.
+- Live Demo button.
+
+Include the following projects:
+
+### Project 1: TaskFlow
+Description:
+"A task management application that helps users organize, manage, and track their daily activities."
+
+Technologies:
+React, TypeScript, Django, Django REST Framework, SQLite/MySQL.
+
+Features:
+- User authentication.
+- Task creation and management.
+- Task categories.
+- Task priorities.
+- Task filtering.
+- Dashboard and reports.
+
+### Project 2: Digital Library Management System
+Description:
+"A digital library management system designed to manage books, members, and borrowing activities."
+
+Technologies:
+React, JavaScript, Express.js, MySQL.
+
+Features:
+- Book management.
+- Member management.
+- Borrowing records.
+- Authentication.
+- Library tracking.
+
+### Project 3: Parking Management System
+Description:
+"A parking management application designed to manage vehicles, parking spaces, and parking records."
+
+Technologies:
+React, JavaScript, Express.js, MySQL.
+
+Features:
+- Vehicle management.
+- Parking slot management.
+- Parking records.
+- User and administrator roles.
+- Reports.
+
+### Project 4: SwiftWheels
+Description:
+"A software project focused on providing digital solutions for vehicle and transportation management."
+
+Technologies:
+Display only technologies that are confirmed in the actual project.
+
+IMPORTANT:
+Do not invent GitHub repository URLs or live demo links. Use clearly marked placeholders that I can replace later.
+
+## 8. Experience and Education Section
+
+Title: "My Journey"
+
+Include:
+
+### Education
+Software Development
+High School Level
+
+### Internship Experience
+
+**Editech**
+Software Development Intern
+
+**Fabritech**
+Software Development Intern
+
+Use a modern vertical timeline design.
+
+Do not invent employment dates, responsibilities, or qualifications. Leave editable placeholders where details are missing.
+
+## 9. Contact Section
+
+Title: "Let's Work Together"
+
+Description:
+"Have a project idea or an opportunity? I'd be happy to connect and discuss how I can contribute."
+
+Include:
+- Email address placeholder.
+- GitHub profile link placeholder.
+- LinkedIn profile link placeholder.
+- Location: Kigali, Rwanda.
+
+Create a contact form with:
+- Full Name
+- Email Address
+- Subject
+- Message
+- Send Message button.
+
+Use JavaScript validation for required fields and email format.
+
+Do not pretend the form sends messages to an email server. Clearly indicate that a backend or email service must be connected for actual delivery.
+
+## 10. Footer
+
+Include:
+- RENE logo.
+- Short professional description.
+- Navigation links.
+- Social media links.
+- Copyright text with the current year generated using JavaScript.
+
+## 11. JavaScript Functionality
+
+Implement the following using vanilla JavaScript:
+
+1. Responsive mobile navigation.
+2. Smooth scrolling.
+3. Active navigation section highlighting.
+4. Scroll-to-top button.
+5. Reveal-on-scroll animations using IntersectionObserver.
+6. Contact form validation.
+7. Dynamic copyright year.
+8. Close the mobile menu after clicking a navigation link.
+
+Keep JavaScript clean, organized, and easy to understand.
+
+## 12. Responsive Design
+
+The website must work perfectly on:
+
+- Desktop computers.
+- Laptops.
+- Tablets.
+- Mobile phones.
+
+Use CSS media queries.
+
+Ensure:
+- No horizontal scrolling.
+- Proper spacing on small screens.
+- Responsive project cards.
+- Readable typography.
+- Mobile-friendly navigation.
+- Properly sized images.
+
+## 13. Code Quality Requirements
+
+- Write semantic HTML5.
+- Use clean, organized CSS.
+- Use CSS variables for colors and common styling.
+- Use reusable CSS classes.
+- Avoid unnecessary code duplication.
+- Add comments to explain important sections.
+- Use accessible labels and meaningful alt attributes.
+- Ensure all buttons and links have meaningful behavior.
+- Do not use React, Bootstrap, Tailwind frameworks, or any frontend framework.
+- Use vanilla HTML, CSS, and JavaScript only.
+- External icon libraries such as Lucide or Font Awesome are allowed through CDN if needed.
+
+## 14. Final Deliverable
+
+Create exactly one file:
+
+`rene.html`
+
+All HTML, CSS, and JavaScript must be contained in this file.
+
+The final portfolio must be:
+- Professional.
+- Modern.
+- Minimalist.
+- Fully responsive.
+- Interactive.
+- Easy to customize.
+- Ready to run directly in a web browser.
+
+Do not just provide a design explanation. Actually implement the complete working portfolio in `rene.html`.
+
+Before finishing, check the entire file for broken HTML, CSS, JavaScript errors, missing sections, and nonfunctional navigation.
+
+**FINAL DESIGN GOAL:**
+
+Make the portfolio look like a premium personal website belonging to a professional software developer, with a clean white-and-blue aesthetic, excellent typography, elegant project cards, and smooth interactions.

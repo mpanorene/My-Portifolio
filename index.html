@@ -453,120 +453,62 @@
       50% { transform: translateY(-8px); }
     }
 
-    /* ============================================================
-       ABOUT
-    ============================================================ */
-    .about-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 64px;
-      align-items: center;
-    }
-    .about-text p {
-      color: var(--slate);
-      margin-bottom: 16px;
-      line-height: 1.8;
-    }
-    .about-cards {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 14px;
-      margin-bottom: 32px;
-    }
-    .about-card {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-      background: var(--white);
-      border: 1.5px solid var(--border);
-      border-radius: var(--radius);
-      padding: 16px 20px;
-      transition: var(--transition);
-    }
-    .about-card:hover {
-      border-color: var(--blue-light);
-      box-shadow: var(--shadow);
-      transform: translateX(4px);
-    }
-    .about-card-icon {
-      width: 44px; height: 44px; min-width: 44px;
-      border-radius: 10px;
-      background: var(--blue-pale);
-      display: flex; align-items: center; justify-content: center;
-      color: var(--blue);
-      font-size: 1.1rem;
-    }
-    .about-card-title {
-      font-weight: 700;
-      font-size: .95rem;
-      color: var(--navy);
-      margin-bottom: 2px;
-    }
-    .about-card-desc {
-      font-size: .82rem;
-      color: var(--slate);
-    }
+    
+/* ============================================================
+   ABOUT
+============================================================ */
 
-    /* Right side of about */
-    .about-visual {
-      position: relative;
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-    }
-    .about-img-box {
-      border-radius: var(--radius-lg);
-      overflow: hidden;
-      background: linear-gradient(135deg, #2563eb 0%, #818cf8 50%, #06b6d4 100%);
-      height: 280px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      position: relative;
-    }
-    .about-img-box-inner {
-      text-align: center;
-      color: var(--white);
-    }
-    .about-img-box-inner i {
-      font-size: 4rem;
-      margin-bottom: 10px;
-      display: block;
-    }
-    .about-img-box-inner p {
-      font-weight: 600;
-      font-size: .9rem;
-      color: rgba(255,255,255,.85);
-      margin: 0;
-    }
+.about-grid {
+  display: block;
+  max-width: 850px;
+  margin: 0 auto;
+}
 
-    .about-info-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 14px;
-    }
-    .about-info-card {
-      background: var(--white);
-      border: 1.5px solid var(--border);
-      border-radius: var(--radius);
-      padding: 18px;
-      text-align: center;
-    }
-    .about-info-card i {
-      font-size: 1.4rem;
-      color: var(--blue);
-      margin-bottom: 8px;
-    }
-    .about-info-card span {
-      display: block;
-      font-size: .78rem;
-      font-weight: 600;
-      color: var(--slate);
-    }
-    .about-info-card strong {
-      font-size: .9rem;
-      color: var(--navy);
-    }
+.about-text {
+  width: 100%;
+}
+
+.about-text p {
+  color: var(--slate);
+  font-size: 1rem;
+  line-height: 1.9;
+  margin-bottom: 18px;
+  text-align: left;
+}
+
+.about-text p:last-child {
+  margin-bottom: 0;
+}
+
+/* About heading */
+.about-text h3 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 24px;
+  line-height: 1.4;
+}
+
+.about-text h3 span {
+  color: var(--blue);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .about-grid {
+    max-width: 100%;
+  }
+
+  .about-text h3 {
+    font-size: 1.5rem;
+  }
+
+  .about-text p {
+    font-size: .92rem;
+    line-height: 1.8;
+  }
+}
+
 
     /* ============================================================
        SKILLS
@@ -849,92 +791,6 @@
       font-size: .82rem;
       padding: 9px 16px;
     }
-
-    /* ============================================================
-       EXPERIENCE / TIMELINE
-    ============================================================ */
-    .journey-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 48px;
-    }
-    .journey-col-title {
-      font-weight: 700;
-      font-size: 1rem;
-      color: var(--navy);
-      margin-bottom: 28px;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-    .journey-col-title i {
-      width: 36px; height: 36px;
-      background: var(--blue-pale);
-      border-radius: 8px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--blue);
-      font-size: .9rem;
-    }
-
-    .timeline { position: relative; padding-left: 28px; }
-    .timeline::before {
-      content: '';
-      position: absolute;
-      left: 7px; top: 0; bottom: 0;
-      width: 2px;
-      background: linear-gradient(to bottom, var(--blue), var(--border));
-      border-radius: 2px;
-    }
-    .timeline-item { position: relative; margin-bottom: 32px; }
-    .timeline-item::before {
-      content: '';
-      position: absolute;
-      left: -24px; top: 6px;
-      width: 12px; height: 12px;
-      border-radius: 50%;
-      background: var(--blue);
-      border: 2px solid var(--white);
-      box-shadow: 0 0 0 2px var(--blue);
-    }
-    .timeline-card {
-      background: var(--white);
-      border: 1.5px solid var(--border);
-      border-radius: var(--radius);
-      padding: 20px 22px;
-      transition: var(--transition);
-    }
-    .timeline-card:hover {
-      border-color: var(--blue-light);
-      box-shadow: var(--shadow);
-    }
-    .timeline-period {
-      font-size: .75rem;
-      font-weight: 600;
-      color: var(--blue);
-      background: var(--blue-pale);
-      border-radius: 999px;
-      padding: 2px 10px;
-      display: inline-block;
-      margin-bottom: 8px;
-    }
-    .timeline-title {
-      font-weight: 700;
-      font-size: .95rem;
-      color: var(--navy);
-    }
-    .timeline-org {
-      font-size: .85rem;
-      color: var(--slate);
-      margin-bottom: 8px;
-    }
-    .timeline-desc {
-      font-size: .83rem;
-      color: var(--slate-light);
-      line-height: 1.6;
-    }
-
     /* ============================================================
        CONTACT
     ============================================================ */
@@ -1227,11 +1083,10 @@
           <li><a href="#about">About</a></li>
           <li><a href="#skills">Skills</a></li>
           <li><a href="#projects">Projects</a></li>
-          <li><a href="#experience">Experience</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
 
-        <a href="#contact" class="btn btn-primary nav-cta">Let's Talk <i class="fa-solid fa-arrow-right"></i></a>
+        
         <button class="dark-toggle" id="dark-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
           <i class="fa-solid fa-moon" id="dark-icon"></i>
         </button>
@@ -1246,7 +1101,6 @@
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
         <a href="#contact">Contact</a>
       </div>
     </div>
@@ -1327,87 +1181,57 @@
     </div>
   </section>
 
-  <!-- ============================================================
-       ABOUT
-  ============================================================ -->
-  <section id="about" aria-label="About Me">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-label">About Me</span>
-        <h2 class="section-title">Who I Am</h2>
-        <p class="section-subtitle">A software developer passionate about building meaningful digital products.</p>
-      </div>
+  
 
-      <div class="about-grid">
-        <div class="reveal">
-          <p>
-            I am a software development enthusiast with practical experience building web applications
-            and working with modern development technologies. I enjoy every phase of building software —
-            from translating an idea into a database schema, to crafting a pixel-perfect interface.
-          </p>
-          <p>
-            My background spans both frontend and backend development. I work with modern JavaScript
-            frameworks on the client side, and Python-based stacks on the server side. I'm comfortable
-            building and consuming REST APIs, designing relational database schemas, and writing clean,
-            maintainable code.
-          </p>
-          <p>
-            I am always learning — whether it's a new framework, a design pattern, or a better way to
-            structure a project. My goal is to build software that is useful, reliable, and enjoyable to use.
-          </p>
+<!-- ABOUT SECTION -->
+<section id="about" aria-label="About Me">
+  <div class="container">
 
-          <div class="about-cards">
-            <div class="about-card">
-              <div class="about-card-icon"><i class="fa-solid fa-laptop-code"></i></div>
-              <div>
-                <div class="about-card-title">Software Development</div>
-                <div class="about-card-desc">Building complete, functional software products end-to-end.</div>
-              </div>
-            </div>
-            <div class="about-card">
-              <div class="about-card-icon"><i class="fa-solid fa-globe"></i></div>
-              <div>
-                <div class="about-card-title">Web Application Development</div>
-                <div class="about-card-desc">Creating modern, responsive, and accessible web experiences.</div>
-              </div>
-            </div>
-            <div class="about-card">
-              <div class="about-card-icon"><i class="fa-solid fa-seedling"></i></div>
-              <div>
-                <div class="about-card-title">Continuous Learning</div>
-                <div class="about-card-desc">Staying up-to-date with technologies, tools, and best practices.</div>
-              </div>
-            </div>
-          </div>
-
-          <a href="#" class="btn btn-primary" aria-label="Download CV (placeholder)">
-            <i class="fa-solid fa-download"></i> Download CV
-          </a>
-        </div>
-
-        <div class="about-visual reveal">
-          <div class="about-img-box">
-            <div class="about-img-box-inner">
-              <i class="fa-solid fa-terminal"></i>
-              <p>Building digital solutions</p>
-            </div>
-          </div>
-          <div class="about-info-row">
-            <div class="about-info-card">
-              <i class="fa-solid fa-map-marker-alt"></i>
-              <span>Location</span>
-              <strong>Kigali, Rwanda</strong>
-            </div>
-            <div class="about-info-card">
-              <i class="fa-solid fa-briefcase"></i>
-              <span>Availability</span>
-              <strong>Open to Work</strong>
-            </div>
-          </div>
-        </div>
-      </div>
+    <div class="section-header reveal">
+      <span class="section-label">ABOUT ME</span>
+      <h2 class="section-title">Who I Am</h2>
+      <p class="section-subtitle">
+        Get to know me and my journey in software development.
+      </p>
     </div>
-  </section>
+
+    <div class="about-content reveal">
+
+      <h3>
+        Hello, I'm <span class="about-highlight">Rene Prince</span>.
+      </h3>
+
+      <p>
+        I am Iraguha Mpano Rene Prince, a software developer from
+        Kigali, Rwanda, passionate about technology and building
+        meaningful digital solutions.
+      </p>
+
+      <p>
+        I have a background in software development and experience
+        working with frontend and backend technologies. I enjoy
+        developing responsive web applications, building REST APIs,
+        managing databases, and solving real-world problems through code.
+      </p>
+
+      <p>
+        My technical interests include JavaScript, React, Python,
+        Django, HTML, CSS, and MySQL. Through personal projects and
+        internship experiences at Editech and Fabritech, I continue
+        to develop my technical and problem-solving skills.
+      </p>
+
+      <p>
+        I am always eager to learn, improve my skills, explore new
+        technologies, and grow as a software developer.
+      </p>
+
+    </div>
+
+  </div>
+</section>
+
+
 
   <!-- ============================================================
        SKILLS
@@ -1666,46 +1490,12 @@
               <a href="https://github.com/mpanorene/LMS" class="btn btn-outline" aria-label="View Digital Library on GitHub">
                 <i class="fa-brands fa-github"></i> GitHub
               </a>
-              <!-- <a href="#" class="btn btn-primary" aria-label="View Digital Library live demo">
-                <i class="fa-solid fa-external-link-alt"></i> Live Demo
-              </a> -->
+             
             </div>
           </div>
         </article>
 
-        <!-- Parking System
-        <article class="project-card reveal" aria-label="Parking Management Project">
-          <div class="project-banner banner-3">
-            <i class="fa-solid fa-square-parking"></i>
-            <span class="project-banner-label">Full Stack</span>
-          </div>
-          <div class="project-body">
-            <h3 class="project-name">Parking Management System</h3>
-            <p class="project-desc">
-              A parking management application designed to manage vehicles, parking spaces, and parking records with role-based access.
-            </p>
-            <div class="project-features">
-              <span class="project-feature">Vehicle Management</span>
-              <span class="project-feature">Slot Management</span>
-              <span class="project-feature">Admin & User Roles</span>
-              <span class="project-feature">Reports</span>
-            </div>
-            <div class="project-techs">
-              <span class="tech-badge">React</span>
-              <span class="tech-badge">JavaScript</span>
-              <span class="tech-badge">Express.js</span>
-              <span class="tech-badge">MySQL</span>
-            </div>
-            <div class="project-actions">
-              <a href="#" class="btn btn-outline" aria-label="View Parking System on GitHub">
-                <i class="fa-brands fa-github"></i> GitHub
-              </a>
-              <a href="#" class="btn btn-primary" aria-label="View Parking System live demo">
-                <i class="fa-solid fa-external-link-alt"></i> Live Demo
-              </a>
-            </div>
-          </div>
-        </article> -->
+        
 
         <!-- SwiftWheels -->
         <article class="project-card reveal" aria-label="SwiftWheels Project">
@@ -1731,9 +1521,7 @@
               <a href="#" class="btn btn-outline" aria-label="View SwiftWheels on GitHub">
                 <i class="fa-brands fa-github"></i> GitHub
               </a>
-              <!-- <a href="#" class="btn btn-primary" aria-label="View SwiftWheels live demo">
-                <i class="fa-solid fa-external-link-alt"></i> Live Demo
-              </a> -->
+              
             </div>
           </div>
         </article>
@@ -1741,80 +1529,6 @@
       </div>
     </div>
   </section>
-
-  <!-- ============================================================
-       EXPERIENCE / EDUCATION
-  ============================================================ -->
-  <section id="experience" aria-label="Experience and Education">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-label">Experience</span>
-        <h2 class="section-title">My Journey</h2>
-        <p class="section-subtitle">Education and professional experience that have shaped my development path.</p>
-      </div>
-
-      <div class="journey-grid">
-
-        <!-- Education -->
-        <div class="reveal">
-          <div class="journey-col-title">
-            <i class="fa-solid fa-graduation-cap"></i>
-            Education
-          </div>
-          <div class="timeline">
-            <div class="timeline-item">
-              <div class="timeline-card">
-                <span class="timeline-period">[ 2023 ] — [ 2026 ]</span>
-                <div class="timeline-title">Software Development</div>
-                <div class="timeline-org">High School Level · [ School name — RUNDA TSS]</div>
-                <div class="timeline-desc">
-                  Studied software development fundamentals including programming concepts, web technologies, 
-                  databases, and software engineering practices.
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Internships -->
-        <div class="reveal">
-          <div class="journey-col-title">
-            <i class="fa-solid fa-briefcase"></i>
-            Internship Experience
-          </div>
-          <div class="timeline">
-
-            <div class="timeline-item">
-              <div class="timeline-card">
-                <span class="timeline-period">[ Dates — 15/02/2026 ]</span>
-                <div class="timeline-title">Software Development Intern</div>
-                <div class="timeline-org">Editech</div>
-                <div class="timeline-desc">
-                  Worked on software development projects, gaining practical experience with real-world
-                  codebases and development workflows. [ Add specific responsibilities here ]
-                </div>
-              </div>
-            </div>
-
-            <div class="timeline-item">
-              <div class="timeline-card">
-                <span class="timeline-period">[ Dates — 21/04/2024 ]</span>
-                <div class="timeline-title">Software Development Intern</div>
-                <div class="timeline-org">Fabritech</div>
-                <div class="timeline-desc">
-                  Contributed to software development tasks, working within a team environment and applying
-                  development skills in a professional setting. [ Add specific responsibilities here ]
-                </div>
-              </div>
-            </div>
-
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
   <!-- ============================================================
        CONTACT
   ============================================================ -->
@@ -1934,7 +1648,6 @@
             <li><a href="#about">About</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#projects">Projects</a></li>
-            <li><a href="#experience">Experience</a></li>
             <li><a href="#contact">Contact</a></li>
           </ul>
         </div>
